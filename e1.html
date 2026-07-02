@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>A basic background</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            .hero {
+                height: 800px;
+                background-image: url("https://picsum.photos/1200/800");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .hero-text {
+                text-align: center;
+                color: #ffffff;
+                background-color: rgba(0, 0, 0, 0.45);
+                padding: 30px 50px;
+                border-radius: 6px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+                margin-bottom: 10px;
+                text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+            }
+
+            .hero-text p {
+                font-size: 1.1rem;
+                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Welcome to My Page</h1>
+                <p>This is a hero section with a background image that covers the entire container and is centered.</p>
+            </div>
+        </div>
+    </body>
+</html>

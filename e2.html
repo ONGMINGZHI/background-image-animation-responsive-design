@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Animation</title>
+    <style>
+        
+        *{
+            box-sizing: border-box;
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            background-color:  rgb(14, 208, 230);
+            margin: 60px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .box:hover{
+           animation-name: animation;
+           animation-duration: 3s;
+           animation-fill-mode: forwards;
+           
+        }
+        @keyframes animation{
+            from{
+                background-color:rgb(14, 208, 230); 
+                 width: 200px;
+                height: 200px;
+                box-shadow: none;
+            }
+            to{
+                background-color: rgb(217, 84, 84);
+                width: 300px;
+                height: 300px;
+               box-shadow: 0 8px 12px 0 rgba(0,0,0,0.2);
+
+            }
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="box">
+     Hover Over Me
+    </div>
+</body>
+</html>
